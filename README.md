@@ -125,11 +125,6 @@ MIT — do whatever you want, just don't hold me liable.
 ---
 
 
-
-# ==================================================================================================================================================
-
-
-
 # 🛡️ Discord Security Bot — Deutsch
 
 Ein selbst gehosteter Discord-Sicherheitsbot auf Basis von [discord.py](https://github.com/Rapptz/discord.py). Er scannt Nachrichten in Echtzeit, schützt gegen Raids, erstellt automatische Server-Backups und bietet ein interaktives Dashboard — vollständig konfigurierbar über Slash-Commands und Umgebungsvariablen.
